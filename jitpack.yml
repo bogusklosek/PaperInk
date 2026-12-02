@@ -1,0 +1,4 @@
+# JitPack's default JDKs stop below 25; SDKMAN installs it.
+before_install:
+  - sdk install java 25-open
+  - sdk use java 25-open

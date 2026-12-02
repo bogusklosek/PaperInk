@@ -1,0 +1,12 @@
+[versions]
+kotlin = "2.4.21"
+snakeyaml = "2.7"
+slf4j = "2.0.17"
+paper = "26.3.build.273-stable"
+
+[libraries]
+kotlin-gradle-plugin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }
+snakeyaml = { module = "org.yaml:snakeyaml", version.ref = "snakeyaml" }
+slf4j-api = { module = "org.slf4j:slf4j-api", version.ref = "slf4j" }
+paper-api = { module = "io.papermc.paper:paper-api", version.ref = "paper" }
+
